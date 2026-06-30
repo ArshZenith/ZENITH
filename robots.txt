@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arshzenith.github.io/zenith/sitemap.xml

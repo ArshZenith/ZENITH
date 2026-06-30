@@ -1,0 +1,36 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#050506"/>
+  <path d="M0 0h1200v630H0z" fill="url(#bg)"/>
+  <path d="M-80 120c240-96 410-66 610 90 170 132 348 118 750-48v430H-80V120Z" fill="url(#veil)" opacity=".72"/>
+  <g opacity=".18">
+    <path d="M0 115h1200M0 230h1200M0 345h1200M0 460h1200M0 575h1200" stroke="white"/>
+    <path d="M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630" stroke="white"/>
+  </g>
+  <circle cx="600" cy="315" r="202" stroke="url(#ring)" stroke-opacity=".42" stroke-width="1"/>
+  <path d="M492 176h228L558 358h162v58H480l164-182H492v-58Z" fill="none" stroke="url(#metal)" stroke-width="18" stroke-linejoin="round"/>
+  <text x="600" y="505" text-anchor="middle" fill="#F7F3EA" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="0">ZENITH</text>
+  <text x="600" y="555" text-anchor="middle" fill="#A5A7AD" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="0">Digital Product Builder</text>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 140) rotate(90) scale(520 780)">
+      <stop stop-color="#142326"/>
+      <stop offset=".38" stop-color="#071011"/>
+      <stop offset="1" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="veil" x1="38" y1="122" x2="1135" y2="532" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78F4FF" stop-opacity=".24"/>
+      <stop offset=".46" stop-color="#D8BD78" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#75F4C8" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="408" y1="120" x2="812" y2="504" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8BD78"/>
+      <stop offset=".52" stop-color="#78F4FF"/>
+      <stop offset="1" stop-color="#75F4C8"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="492" y1="166" x2="720" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".32" stop-color="#D8BD78"/>
+      <stop offset=".67" stop-color="#78F4FF"/>
+      <stop offset="1" stop-color="#F7F3EA"/>
+    </linearGradient>
+  </defs>
+</svg>
